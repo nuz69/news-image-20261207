@@ -1,0 +1,11 @@
+STATUS.md
+gemini-cli-turn*.log
+prompt-cli-turn*.txt
+system-prompt.txt
+gemini_cli_launch.py
+gemini_cli_launch2.py
+news07.json
+generate07.py
+__pycache__/
+*.pyc
+transcripts.tar.gz
